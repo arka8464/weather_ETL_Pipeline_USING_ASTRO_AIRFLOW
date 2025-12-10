@@ -1,0 +1,5 @@
+project:
+  name: astro_airflow
+
+postgres:
+  port: 5433
